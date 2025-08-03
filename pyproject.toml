@@ -1,0 +1,11 @@
+[project]
+name = "quine_builder"
+version = "0.1.0"
+description = "Automatic quine generator for arbitrary (deterministic) Python payloads."
+requires-python = ">=3.8"
+readme = "README.md"
+authors = [{name = "Your Name", email = "you@example.com"}]
+license = {text = "MIT"}
+
+[project.scripts]
+quine-builder = "quine_builder.cli:main"
